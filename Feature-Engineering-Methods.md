@@ -1,0 +1,1 @@
+This is for notes on methods being used for feature engineering
