@@ -25,4 +25,4 @@ For ML methods to be used
 
 * random Survival Forests
 
-* Deep Serve
+* Deep Surv
