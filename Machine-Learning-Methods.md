@@ -4,16 +4,28 @@ https://arxiv.org/pdf/1708.04649.pdf
 
 ![image](https://user-images.githubusercontent.com/6872080/72944968-8bc36700-3d48-11ea-923d-b15690112674.png)
 
-For stats methods
+* It should be noted that when
+the time to event of interest follows a specific distribution, nonparametric methods are
+less efficient compared to the parametric methods.
+    - **Parameteric**
+        - The commonly used distributions in parametric censored regression models are: normal, exponential,weibull, logistic, log-logistic and log-normal. 
+    - **Non-Parameteric**
+
+**For stats methods**
 * Kaplan-Meier (KM) method, 
 * Nelson-Aalen estimator (NA) 
 * Life-Table (LT) method
+    - subjects in the data are grouped into some interval periods according to the time, or if the number of subjects is very large, or when the study is for
+a large population, the Life Table (LT) analysis [Cutler and Ederer 1958] will be a
+more convenient method.
+
 * cox hazard
+    - OSCAR-Cox
 * log rank
 * bayesian model
 
 
-For ML methods to be used
+For **ML methods** to be used
 * survival trees, 
 * Bayesian methods, 
 * neural networks and
