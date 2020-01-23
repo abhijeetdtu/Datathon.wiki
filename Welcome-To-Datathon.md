@@ -11,6 +11,11 @@ To create a model that uses data from the first 24 hours of intensive care to pr
 
 Review of related work on the project you are trying to do. Survey at least one paper on the topic before proposing your own solution (note: your solution can be the same as explained in the related work paper)
 
+A similar research was done on Survival Analysis with primary objective of monitoring these observations is to obtain a better estimate of the time of occurrence of a particular event of interest.One of the main challenges in such time to event data is the presence of censored data. There are various mechanisms to handle censored data before we proceed on to modelling.
+
+
+
+
 A similar research was done to create a model to identify patients at high risk of death in the Emergency department. This study includes all patients admitted to the hospital via the ED during 1 year starting from October 2009. Patients remaining in the ED for more than 24 h before being discharged home and patients who died in ED were rated as hospital admissions.
 
 Study data was collected by triage ED staff from paper medical records and was entered into a study database by research staff. Data included age, gender, time of admission, cause of admission (APACHE II diagnostic category) as established by the ED nurse, vital sign measurements etc. The choice of variables and their weight may be based on clinical experience and intuition. To make scores easier to calculate, simplified correlations between pathological vital signs and outcome are used. Several variables were transformed before inclusion in the analysis.
