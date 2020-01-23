@@ -29,15 +29,23 @@ more convenient method.
 
 
 For **ML methods** to be used
+
 * survival trees, 
+    - recursively partition the data based on a particular splitting criterion, and the objects that are
+similar to each other based on the event of interest will be placed in the same node.
+
 * Bayesian methods, 
 * neural networks and
 * support vector machines,
 
 * active learning, 
 * transfer learning and 
+    - Useful when less data
+    - regularized Cox PH model
 * multi-task learning
 
 * random Survival Forests
 
 * Deep Surv
+* Evolutionary Algorithms
+    -https://www.sciencedirect.com/science/article/pii/S0303264706000463
