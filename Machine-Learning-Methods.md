@@ -9,7 +9,9 @@ the time to event of interest follows a specific distribution, nonparametric met
 less efficient compared to the parametric methods.
     - **Parameteric**
         - The commonly used distributions in parametric censored regression models are: normal, exponential,weibull, logistic, log-logistic and log-normal. 
-       - ![image](https://user-images.githubusercontent.com/6872080/72946277-8405c180-3d4c-11ea-82a9-0c733792e062.png)
+        - ![image](https://user-images.githubusercontent.com/6872080/72946277-8405c180-3d4c-11ea-82a9-0c733792e062.png)
+        - **Weibull Distribution**: The Weibull model, which is characterized by two parameters λ > 0 and k > 0, is the most widely used parametric distribution for survival
+problem 
     - **Non-Parameteric**
 
 **For stats methods**
