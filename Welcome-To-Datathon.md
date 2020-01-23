@@ -11,7 +11,7 @@ To create a model that uses data from the first 24 hours of intensive care to pr
 
 Review of related work on the project you are trying to do. Survey at least one paper on the topic before proposing your own solution (note: your solution can be the same as explained in the related work paper)
 
-A similar research was done on Survival Analysis with primary objective of monitoring these observations is to obtain a better estimate of the time of occurrence of a particular event of interest.One of the main challenges in such time to event data is the presence of censored data. There are various mechanisms to handle censored data before we proceed on to modelling.
+A similar research was done on Survival Analysis,primary objective of monitoring these observations is to obtain a better estimate of the time of occurrence of a particular event of interest.One of the main challenges in such time to event data is the presence of censored data. There are various mechanisms to handle censored data before we proceed on to modelling.
 
 
 
