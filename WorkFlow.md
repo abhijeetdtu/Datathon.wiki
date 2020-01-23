@@ -9,10 +9,11 @@
       - what ever theoretical distribution is fitting
       - maximum-likelihood estimation (MLE) method [Lee and Wang 2003] can be used to estimate the parameters for these models. 
   - A lot of censored data therefore we would need methods which can handle that scenario 
+    - Apparently Machine Learning Models are not feasible when large number of censored records
 
 
 
-* Schedule
+* **Schedule**
      - EDA
      - Feature Engineering
         - Feature reduction/ PCA / Clustering
