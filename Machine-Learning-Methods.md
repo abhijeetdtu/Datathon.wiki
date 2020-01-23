@@ -9,6 +9,7 @@ the time to event of interest follows a specific distribution, nonparametric met
 less efficient compared to the parametric methods.
     - **Parameteric**
         - The commonly used distributions in parametric censored regression models are: normal, exponential,weibull, logistic, log-logistic and log-normal. 
+       - ![image](https://user-images.githubusercontent.com/6872080/72946277-8405c180-3d4c-11ea-82a9-0c733792e062.png)
     - **Non-Parameteric**
 
 **For stats methods**
